@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Song Requests</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body style="margin:0; background:black; display:flex; justify-content:center; align-items:center; height:100vh;">
+
+  <video autoplay playsinline controls style="width:100%; height:auto; max-height:100vh;">
+    <source src="rickroll.mp4" type="video/mp4">
+  </video>
+
+</body>
+</html>
